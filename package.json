@@ -1,0 +1,26 @@
+{
+    "name": "gemini-assignment-solver",
+    "version": "1.0.0",
+    "description": "A Node.js script to solve assignment questions using Google Gemini API with chunking support.",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "keywords": [
+        "gemini",
+        "ai",
+        "assignment",
+        "solver",
+        "chunking"
+    ],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@google/generative-ai": "^0.21.0",
+        "docx": "^9.5.1",
+        "dotenv": "^16.4.5",
+        "marked": "^17.0.1",
+        "pdfkit": "^0.15.0",
+        "puppeteer": "^24.31.0"
+    }
+}
